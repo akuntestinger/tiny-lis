@@ -1,5 +1,4 @@
-import os
-from bisect import*
+import os;from bisect import*
 f,=os.listdir('/input');a=map(int,open('/input/'+f).read().split());g=open('/output/'+f[:-2]+'out','w')
 for _ in range(next(a)):
  s=[]
